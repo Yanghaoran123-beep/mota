@@ -19,7 +19,7 @@ main.floors.MT0=
     [  1, 32,206, 32,  1,202,  1,205,203,209,  1, 31,  0],
     [  1, 29,  0, 29,  1,  0, 81,205,203,209,  1,201,201],
     [  1,  1,210,  1,  1, 82,129,  1,  1,  1,  1,  0,  0],
-    [  1, 31,  0,121,  1,  0,  0,  0,  0,  0,  0,  0,  0],
+    [  1, 31,  0,129,  1,  0,  0,  0,  0,  0,  0,  0,  0],
     [  1, 31,211, 21,  1,  0,  0,  0,  0,  0,  0, 46, 45],
     [  1,  1, 81, 83,  1,  1, 84,  1,  1,  1,203,  1,  1],
     [  1, 27, 29, 27,  1, 24, 21, 22,  1, 21, 21, 21,  1],
@@ -28,33 +28,11 @@ main.floors.MT0=
     "firstArrive": [],
     "parallelDo": "",
     "events": {
-        "3,8": [
-            {
-                "type": "if",
-                "condition": "switch:A",
-                "true": [],
-                "false": [
-                    "\t[听说名字长会有猪跟着念,man]你默念了吗？",
-                    "\t[猪,hero]并没有！",
-                    "\t[右边有个猪,man]这座塔一共10层，快去吧！",
-                    {
-                        "type": "move",
-                        "time": 150,
-                        "keep": true,
-                        "steps": [
-                            "left:2"
-                        ]
-                    },
-                    {
-                        "type": "setValue",
-                        "name": "switch:A",
-                        "value": "true"
-                    }
-                ]
-            }
-        ],
         "6,7": [
             "前面有个猪"
+        ],
+        "3,8": [
+            "想要拿黄钥匙吗，我不会让开的"
         ]
     },
     "changeFloor": {
@@ -63,7 +41,56 @@ main.floors.MT0=
             "stair": "downFloor"
         }
     },
-    "afterBattle": {},
+    "afterBattle": {
+        "9,5": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ],
+        "9,6": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ],
+        "8,5": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ],
+        "8,6": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ],
+        "7,5": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ],
+        "7,6": [
+            {
+                "type": "setValue",
+                "name": "flag:door_MT0_9_4",
+                "operator": "+=",
+                "value": "1"
+            }
+        ]
+    },
     "afterGetItem": {},
     "afterOpenDoor": {},
     "cannotMove": {},
@@ -75,6 +102,27 @@ main.floors.MT0=
 ],
     "width": 13,
     "height": 13,
-    "autoEvent": {},
+    "autoEvent": {
+        "9,4": {
+            "0": {
+                "condition": "flag:door_MT0_9_4==6",
+                "currentFloor": true,
+                "priority": 0,
+                "delayExecute": false,
+                "multiExecute": false,
+                "data": [
+                    {
+                        "type": "openDoor"
+                    },
+                    {
+                        "type": "setValue",
+                        "name": "flag:door_MT0_9_4",
+                        "operator": "=",
+                        "value": "null"
+                    }
+                ]
+            }
+        }
+    },
     "beforeBattle": {}
 }

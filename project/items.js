@@ -58,10 +58,10 @@ var items_296f5d02_12fd_4166_a7c1_b5e830c9ee3a =
 	"redPotion": {
 		"cls": "items",
 		"name": "红血瓶",
-		"text": "，生命+${core.values.redPotion}",
-		"itemEffect": "core.status.hero.hp += core.values.redPotion * core.status.thisMap.ratio",
-		"itemEffectTip": "，生命+${core.values.redPotion * core.status.thisMap.ratio}",
-		"useItemEffect": "core.status.hero.hp += core.values.redPotion",
+		"text": "，生命+${100}",
+		"itemEffect": "core.status.hero.hp += 100;",
+		"itemEffectTip": "，生命+${100}",
+		"useItemEffect": "core.status.hero.hp += 100;",
 		"canUseItemEffect": "true"
 	},
 	"bluePotion": {
@@ -96,23 +96,17 @@ var items_296f5d02_12fd_4166_a7c1_b5e830c9ee3a =
 		"name": "破旧的剑",
 		"text": "一把已经生锈的剑",
 		"equip": null,
-		"itemEffect": "core.status.hero.atk += 20",
-		"itemEffectTip": "攻击+20",
-		"useItemEffect": "core.status.hero.atk += 20"
+		"itemEffect": "core.status.hero.atk += 10",
+		"itemEffectTip": "攻击+10",
+		"useItemEffect": "core.status.hero.atk += 10"
 	},
 	"sword1": {
 		"cls": "items",
 		"name": "铁剑",
 		"text": "一把很普通的铁剑",
-		"equip": {
-			"type": 0,
-			"animate": "sword",
-			"value": {
-				"atk": 10
-			}
-		},
-		"itemEffect": "core.status.hero.atk += 10",
-		"itemEffectTip": "，攻击+10"
+		"equip": null,
+		"itemEffect": "core.status.hero.atk += 50",
+		"itemEffectTip": "攻击+50"
 	},
 	"sword2": {
 		"cls": "items",
@@ -174,14 +168,9 @@ var items_296f5d02_12fd_4166_a7c1_b5e830c9ee3a =
 		"cls": "items",
 		"name": "破旧的盾",
 		"text": "一个很破旧的铁盾",
-		"equip": {
-			"type": 1,
-			"value": {
-				"def": 0
-			}
-		},
-		"itemEffect": "core.status.hero.def += 0",
-		"itemEffectTip": "，防御+0"
+		"equip": null,
+		"itemEffect": "core.status.hero.def += 10",
+		"itemEffectTip": "防御+10"
 	},
 	"shield1": {
 		"cls": "items",

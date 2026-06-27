@@ -5,11 +5,14 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 			"MT0",
 			"MT1",
 			"MT2",
-			"MT3"
+			"MT3",
+			"MT4",
+			"MT5"
 		],
 		"floorPartitions": [],
 		"images": [
-			"fm.png",
+			"brave.png",
+			"fm.jpg",
 			"hero.png",
 			"winskin.png"
 		],
@@ -502,18 +505,14 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 			{
 				"id": "shop1",
 				"text": "\t[贪婪之神,moneyShop]勇敢的猪猪侠啊, 给我20金币就可以：",
-				"textInList": "2F金币商店",
+				"textInList": "1F金币商店",
 				"mustEnable": false,
 				"disablePreview": false,
 				"choices": [
 					{
 						"text": "生命+500",
-						"need": "状态：金币>=20",
+						"need": "status:money>=20",
 						"action": [
-							{
-								"type": "comment",
-								"text": "新版商店中需要手动扣减金币和增加访问次数"
-							},
 							{
 								"type": "setValue",
 								"name": "status:money",
@@ -530,12 +529,8 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 					},
 					{
 						"text": "攻击+3",
-						"need": "状态：金币>=20",
+						"need": "status:money>=20",
 						"action": [
-							{
-								"type": "comment",
-								"text": "新版商店中需要手动扣减金币和增加访问次数"
-							},
 							{
 								"type": "setValue",
 								"name": "status:money",
@@ -552,12 +547,8 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 					},
 					{
 						"text": "防御+3",
-						"need": "状态：金币>=20",
+						"need": "status:money>=20",
 						"action": [
-							{
-								"type": "comment",
-								"text": "新版商店中需要手动扣减金币和增加访问次数"
-							},
 							{
 								"type": "setValue",
 								"name": "status:money",
@@ -583,7 +574,7 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 				"choices": [
 					{
 						"text": "全面提升（120经验）",
-						"need": "状态：经验>=120",
+						"need": "status:exp>=120",
 						"action": [
 							{
 								"type": "setValue",
@@ -619,7 +610,7 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 					},
 					{
 						"text": "提升攻击力（40经验）",
-						"need": "状态：经验>=40",
+						"need": "status:exp>=40",
 						"action": [
 							{
 								"type": "setValue",
@@ -637,7 +628,7 @@ var data_a1e2fb4a_e986_4524_b0da_9b7ba7c0874d =
 					},
 					{
 						"text": "提升防御力（40经验）",
-						"need": "状态：经验>=40",
+						"need": "status:exp>=40",
 						"action": [
 							{
 								"type": "setValue",
